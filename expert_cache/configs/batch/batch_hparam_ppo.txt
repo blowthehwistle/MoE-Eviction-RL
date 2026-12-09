@@ -1,0 +1,17 @@
+# PPO 하이퍼파라미터 한 개씩 바꾸기 (2026-12-07). 기준 = configs/ppo.yaml(lr 3e-4, clip 0.2, GAE λ 0.95, γ 0.99, entropy 0.01) = main_ppo_s0~4.
+# 나머지는 그대로 두고 하나만 바꾼다. 시드 3개. 형식: 이름|스크립트|추가 인자
+hpp_lr1e-4_s0|train_ppo|--seed 0 --set lr=1e-4
+hpp_lr1e-4_s1|train_ppo|--seed 1 --set lr=1e-4
+hpp_lr1e-4_s2|train_ppo|--seed 2 --set lr=1e-4
+hpp_lr1e-3_s0|train_ppo|--seed 0 --set lr=1e-3
+hpp_lr1e-3_s1|train_ppo|--seed 1 --set lr=1e-3
+hpp_lr1e-3_s2|train_ppo|--seed 2 --set lr=1e-3
+hpp_clip0.1_s0|train_ppo|--seed 0 --set clip=0.1
+hpp_clip0.1_s1|train_ppo|--seed 1 --set clip=0.1
+hpp_clip0.1_s2|train_ppo|--seed 2 --set clip=0.1
+hpp_lam0.8_s0|train_ppo|--seed 0 --set lam=0.8
+hpp_lam0.8_s1|train_ppo|--seed 1 --set lam=0.8
+hpp_lam0.8_s2|train_ppo|--seed 2 --set lam=0.8
+hpp_ent0_s0|train_ppo|--seed 0 --set ent_coef=0.0
+hpp_ent0_s1|train_ppo|--seed 1 --set ent_coef=0.0
+hpp_ent0_s2|train_ppo|--seed 2 --set ent_coef=0.0

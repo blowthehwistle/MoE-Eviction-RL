@@ -1,0 +1,9 @@
+C: 32
+cost: none
+decisions: 300000
+epochs: 10
+features: idle_time,recent_freq
+layer: 8
+name: sup_nocross_s2
+seed: 2
+variant: ours

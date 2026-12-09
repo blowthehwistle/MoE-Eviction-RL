@@ -1,0 +1,31 @@
+[project]
+name = "expert-cache-rl"
+version = "0.1.0"
+description = "Sogang RL course project: RL-based expert cache eviction for offloaded MoE inference (OLMoE-1B-7B)"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "torch==2.11.0",          # cu128 빌드: RTX 50 시리즈(sm_120)는 CUDA 12.8+ 필요
+    "transformers==5.21.0",   # OLMoE 모듈 구조(OlmoeTopKRouter/OlmoeExperts)가 이 버전 기준. ~/Research/MoE와 같은 버전
+    "accelerate",
+    "datasets",
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "pyyaml",
+    "pytest",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]   # tests/와 scripts/에서 `import cache`가 되게
+testpaths = ["tests"]

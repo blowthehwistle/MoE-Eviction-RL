@@ -1,0 +1,7 @@
+C: 32
+decisions: 300000
+epochs: 10
+layer: 8
+name: sup_ours_s0
+seed: 0
+variant: ours

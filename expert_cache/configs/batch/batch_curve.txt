@@ -1,0 +1,11 @@
+# 학습 곡선용 실행 (2026-12-06): 본 실험과 같은 설정 + 학습 전 평가와 초반 촘촘한 평가, 에피소드별 기록. 형식: 이름|스크립트|추가 인자
+curve_dqn_s0|train_dqn|--seed 0 --set eval_early_every=500 eval_early_until=20000
+curve_ppo_s0|train_ppo|--seed 0 --set eval_early_every=4096 eval_early_until=61440
+curve_dqn_s1|train_dqn|--seed 1 --set eval_early_every=500 eval_early_until=20000
+curve_ppo_s1|train_ppo|--seed 1 --set eval_early_every=4096 eval_early_until=61440
+curve_dqn_s2|train_dqn|--seed 2 --set eval_early_every=500 eval_early_until=20000
+curve_ppo_s2|train_ppo|--seed 2 --set eval_early_every=4096 eval_early_until=61440
+curve_dqn_s3|train_dqn|--seed 3 --set eval_early_every=500 eval_early_until=20000
+curve_ppo_s3|train_ppo|--seed 3 --set eval_early_every=4096 eval_early_until=61440
+curve_dqn_s4|train_dqn|--seed 4 --set eval_early_every=500 eval_early_until=20000
+curve_ppo_s4|train_ppo|--seed 4 --set eval_early_every=4096 eval_early_until=61440

@@ -1,0 +1,11 @@
+stream,layer,policy,seed,miss_rate
+test,8,sup_nocross,0,0.12198809866802597
+test,8,sup_nocross,1,0.12140826887701957
+test,8,sup_nocross,2,0.12175871545400146
+test,8,sup_nocross,3,0.12238148533942067
+test,8,sup_nocross,4,0.12214877773099
+ood,8,sup_nocross,0,0.1832061368177681
+ood,8,sup_nocross,1,0.18315121303106072
+ood,8,sup_nocross,2,0.18319436743490222
+ood,8,sup_nocross,3,0.1833015995899024
+ood,8,sup_nocross,4,0.18334867712136588

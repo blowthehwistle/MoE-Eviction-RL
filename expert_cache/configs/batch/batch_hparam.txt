@@ -1,0 +1,17 @@
+# DQN 하이퍼파라미터 한 개씩 바꾸기 (2026-12-07). 기준 = configs/dqn.yaml(lr 1e-4, target 1만, γ 0.99, Double 끔) = main_dqn_s0~4.
+# 나머지는 그대로 두고 하나만 바꾼다. 시드 3개. 형식: 이름|스크립트|추가 인자
+hp_lr3e-4_s0|train_dqn|--seed 0 --set lr=3e-4
+hp_lr3e-4_s1|train_dqn|--seed 1 --set lr=3e-4
+hp_lr3e-4_s2|train_dqn|--seed 2 --set lr=3e-4
+hp_lr3e-5_s0|train_dqn|--seed 0 --set lr=3e-5
+hp_lr3e-5_s1|train_dqn|--seed 1 --set lr=3e-5
+hp_lr3e-5_s2|train_dqn|--seed 2 --set lr=3e-5
+hp_target2k_s0|train_dqn|--seed 0 --set target_every=2000
+hp_target2k_s1|train_dqn|--seed 1 --set target_every=2000
+hp_target2k_s2|train_dqn|--seed 2 --set target_every=2000
+hp_g95_s0|train_dqn|--seed 0 --set gamma=0.95
+hp_g95_s1|train_dqn|--seed 1 --set gamma=0.95
+hp_g95_s2|train_dqn|--seed 2 --set gamma=0.95
+hp_double_s0|train_dqn|--seed 0 --set double=true
+hp_double_s1|train_dqn|--seed 1 --set double=true
+hp_double_s2|train_dqn|--seed 2 --set double=true

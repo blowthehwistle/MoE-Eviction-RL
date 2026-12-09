@@ -1,0 +1,27 @@
+# PPO 기본 설정 (layer 8, C=32). 환경·데이터 설정은 configs/dqn.yaml과 같게 둔다.
+layer: 8
+C: 32
+horizon: 16
+ep_len: 2048
+warm: 512
+reward_mode: attributed
+gamma: 0.99          # 토큰 단위 할인 (semi-MDP)
+lam: 0.95            # GAE λ
+steps: 300000        # 총 결정 수
+n_rollout: 4096      # update 한 번에 모으는 결정 수
+n_epochs: 4
+minibatch: 512
+clip: 0.2            # PPO clip ε
+lr: 0.0003
+vf_coef: 0.5
+ent_coef: 0.01
+hidden: 64
+reward_scale: 0.1
+val_frac: 0.1
+eval_every: 20000
+eval_early_every: 0  # 학습 곡선용 초반 평가 간격 (0이면 끔). curve 실행에서만 씀
+eval_early_until: 0
+threads: 4
+oracle: false
+features: [idle_time, recent_freq, reuse_prob]
+cost: none          # 혼합 정밀도 실험: none | freq | random (data/cost_L{layer}_{이름}.npy, scripts/data/build_cost.py)

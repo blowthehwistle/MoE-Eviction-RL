@@ -1,0 +1,29 @@
+# DQN 기본 설정 (layer 8, C=32). 값 근거는 주석. 시드는 --seed로 준다.
+layer: 8
+C: 32
+horizon: 16          # reuse_prob의 시간 범위 (토큰)
+ep_len: 2048         # 에피소드 길이 (토큰). 결정은 약 2,200번 (토큰당 miss 약 1개)
+warm: 512            # 에피소드 앞에서 LRU로 cache를 채우는 토큰 수
+steps: 300000        # 학습 결정 수 (env step)
+gamma: 0.99          # 토큰 단위 할인율 (semi-MDP). 대략 100토큰 앞까지 봄
+lr: 0.0001            # 학습률. 하이퍼파라미터 비교는 results/RESULTS.md 5절 (configs/batch/batch_hparam.txt)
+batch: 256
+buffer: 200000
+learn_start: 10000   # 버퍼가 이만큼 찬 뒤부터 학습
+train_every: 4       # env step 4번마다 gradient step 1번
+target_every: 10000  # target network 복사 주기 (env step 기준)
+eps_end: 0.05
+eps_decay: 100000    # ε: 1 → 0.05로 선형 감소하는 step 수
+hidden: 64
+reward_scale: 0.1    # 보상 -1/miss 를 -0.1로. Q 크기를 줄여 학습을 안정화 (최적 정책은 그대로)
+double: false
+dueling: false       # V(s) + A(s,a) 구조 (cache/dqn.py QNet 설명). false면 후보별 MLP만
+eval_every: 20000
+eval_early_every: 0  # 학습 곡선용 초반 평가 간격 (0이면 끔). curve 실행에서만 씀
+eval_early_until: 0
+val_frac: 0.1        # train 스트림 뒤 10%는 검증 (최고 모델 선택). 학습에는 안 씀
+threads: 4
+oracle: false        # true: sanity check (세 번째 특징을 실제 다음 사용 거리로 바꿈. 최적 = Belady)
+reward_mode: attributed   # delayed: miss가 난 시점의 결정이 벌점 / attributed: 그 expert를 내보낸 결정이 벌점 (cache/env.py 설명)
+features: [idle_time, recent_freq, reuse_prob]   # state 특징 (state 비교 실험에서 바꿈)
+cost: none          # 혼합 정밀도 실험: none | freq | random (data/cost_L{layer}_{이름}.npy, scripts/data/build_cost.py)

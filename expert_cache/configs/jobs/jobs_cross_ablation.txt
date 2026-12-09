@@ -1,0 +1,18 @@
+--layer 8 --groups main_dqn,main_ppo,sup_ours --features idle_time,recent_freq,reuse_prob --shuffle reuse_prob --tag shuf_cross
+--layer 8 --groups main_dqn,main_ppo,sup_ours --features idle_time,recent_freq,reuse_prob --shuffle idle_time --tag shuf_gap
+--layer 8 --groups main_dqn,main_ppo,sup_ours --features idle_time,recent_freq,reuse_prob --shuffle recent_freq --tag shuf_ema
+--layer 1 --groups feat_nocross_dqn,feat_nocross_ppo --features idle_time,recent_freq --tag nocross
+--layer 2 --groups feat_nocross_dqn,feat_nocross_ppo --features idle_time,recent_freq --tag nocross
+--layer 3 --groups feat_nocross_dqn,feat_nocross_ppo --features idle_time,recent_freq --tag nocross
+--layer 4 --groups feat_nocross_dqn,feat_nocross_ppo --features idle_time,recent_freq --tag nocross
+--layer 5 --groups feat_nocross_dqn,feat_nocross_ppo --features idle_time,recent_freq --tag nocross
+--layer 6 --groups feat_nocross_dqn,feat_nocross_ppo --features idle_time,recent_freq --tag nocross
+--layer 7 --groups feat_nocross_dqn,feat_nocross_ppo --features idle_time,recent_freq --tag nocross
+--layer 8 --groups feat_nocross_dqn,feat_nocross_ppo --features idle_time,recent_freq --tag nocross
+--layer 9 --groups feat_nocross_dqn,feat_nocross_ppo --features idle_time,recent_freq --tag nocross
+--layer 10 --groups feat_nocross_dqn,feat_nocross_ppo --features idle_time,recent_freq --tag nocross
+--layer 11 --groups feat_nocross_dqn,feat_nocross_ppo --features idle_time,recent_freq --tag nocross
+--layer 12 --groups feat_nocross_dqn,feat_nocross_ppo --features idle_time,recent_freq --tag nocross
+--layer 13 --groups feat_nocross_dqn,feat_nocross_ppo --features idle_time,recent_freq --tag nocross
+--layer 14 --groups feat_nocross_dqn,feat_nocross_ppo --features idle_time,recent_freq --tag nocross
+--layer 15 --groups feat_nocross_dqn,feat_nocross_ppo --features idle_time,recent_freq --tag nocross

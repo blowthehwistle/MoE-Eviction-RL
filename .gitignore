@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+expert_cache/data/*
+!expert_cache/data/README.md
+*.log
+# 학습된 정책(best.pt)만 저장소에 포함
+*.pt
+!expert_cache/results/**/best.pt

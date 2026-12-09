@@ -1,0 +1,32 @@
+# 본 실험 (2026-11-28). 형식: 이름|스크립트|추가 인자
+main_dqn_s0|train_dqn|--seed 0
+main_ppo_s0|train_ppo|--seed 0
+main_dqn_s1|train_dqn|--seed 1
+main_ppo_s1|train_ppo|--seed 1
+main_dqn_s2|train_dqn|--seed 2
+main_ppo_s2|train_ppo|--seed 2
+main_dqn_s3|train_dqn|--seed 3
+main_ppo_s3|train_ppo|--seed 3
+main_dqn_s4|train_dqn|--seed 4
+main_ppo_s4|train_ppo|--seed 4
+rew_delayed_dqn_s0|train_dqn|--seed 0 --set reward_mode=delayed
+rew_delayed_ppo_s0|train_ppo|--seed 0 --set reward_mode=delayed
+feat_nocross_dqn_s0|train_dqn|--seed 0 --set features=idle_time,recent_freq
+feat_nocross_ppo_s0|train_ppo|--seed 0 --set features=idle_time,recent_freq
+rew_delayed_dqn_s1|train_dqn|--seed 1 --set reward_mode=delayed
+rew_delayed_ppo_s1|train_ppo|--seed 1 --set reward_mode=delayed
+feat_nocross_dqn_s1|train_dqn|--seed 1 --set features=idle_time,recent_freq
+feat_nocross_ppo_s1|train_ppo|--seed 1 --set features=idle_time,recent_freq
+rew_delayed_dqn_s2|train_dqn|--seed 2 --set reward_mode=delayed
+rew_delayed_ppo_s2|train_ppo|--seed 2 --set reward_mode=delayed
+feat_nocross_dqn_s2|train_dqn|--seed 2 --set features=idle_time,recent_freq
+feat_nocross_ppo_s2|train_ppo|--seed 2 --set features=idle_time,recent_freq
+# 시드 맞추기 (2026-12-09): 비교 실행도 시드 5개로
+feat_nocross_dqn_s3|train_dqn|--seed 3 --set features=idle_time,recent_freq
+feat_nocross_ppo_s3|train_ppo|--seed 3 --set features=idle_time,recent_freq
+feat_nocross_dqn_s4|train_dqn|--seed 4 --set features=idle_time,recent_freq
+feat_nocross_ppo_s4|train_ppo|--seed 4 --set features=idle_time,recent_freq
+rew_delayed_dqn_s3|train_dqn|--seed 3 --set reward_mode=delayed
+rew_delayed_ppo_s3|train_ppo|--seed 3 --set reward_mode=delayed
+rew_delayed_dqn_s4|train_dqn|--seed 4 --set reward_mode=delayed
+rew_delayed_ppo_s4|train_ppo|--seed 4 --set reward_mode=delayed

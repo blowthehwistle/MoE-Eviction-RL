@@ -1,0 +1,22 @@
+# 선행 연구식 지도학습 기준선 (2026-11-30). 형식: 이름|스크립트|추가 인자
+sup_flashmoe_s0|train_supervised|--variant flashmoe --seed 0
+sup_flashmoe_s1|train_supervised|--variant flashmoe --seed 1
+sup_flashmoe_s2|train_supervised|--variant flashmoe --seed 2
+sup_flashmoe_s3|train_supervised|--variant flashmoe --seed 3
+sup_flashmoe_s4|train_supervised|--variant flashmoe --seed 4
+sup_carbon_s0|train_supervised|--variant carbon --seed 0
+sup_carbon_s1|train_supervised|--variant carbon --seed 1
+sup_carbon_s2|train_supervised|--variant carbon --seed 2
+sup_carbon_s3|train_supervised|--variant carbon --seed 3
+sup_carbon_s4|train_supervised|--variant carbon --seed 4
+sup_ours_s0|train_supervised|--variant ours --seed 0
+sup_ours_s1|train_supervised|--variant ours --seed 1
+sup_ours_s2|train_supervised|--variant ours --seed 2
+sup_ours_s3|train_supervised|--variant ours --seed 3
+sup_ours_s4|train_supervised|--variant ours --seed 4
+# reuse_prob 제거 지도학습 (2026-12-09): RL의 feat_nocross_*와 같은 비교를 지도학습으로
+sup_nocross_s0|train_supervised|--variant ours --seed 0 --features idle_time,recent_freq
+sup_nocross_s1|train_supervised|--variant ours --seed 1 --features idle_time,recent_freq
+sup_nocross_s2|train_supervised|--variant ours --seed 2 --features idle_time,recent_freq
+sup_nocross_s3|train_supervised|--variant ours --seed 3 --features idle_time,recent_freq
+sup_nocross_s4|train_supervised|--variant ours --seed 4 --features idle_time,recent_freq
